@@ -1,0 +1,19 @@
+name: aiml
+channels:
+  - defaults
+dependencies:
+  - pandas
+  - python=3.11
+  - ipykernel
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - ffmpeg
+  - ipywidgets
+  - plotly
+  - openpyxl
+  - lxml
+  - seaborn
+  - beautifulsoup4
+  - tqdm
+prefix: /opt/miniconda3/envs/aiml

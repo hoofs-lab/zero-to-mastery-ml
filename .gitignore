@@ -19,3 +19,7 @@ data/bluebook-for-bulldozers/
 *.parquet
 *__MACOSX*
 notebook-playground.ipynb
+
+# Personal secrets & macOS clutter
+.env
+.DS_Store
